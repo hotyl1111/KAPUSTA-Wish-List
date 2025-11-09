@@ -1,0 +1,5 @@
+{
+  "name": "Wishlist Creator",
+  "description": "A web application to create, manage, and share wishlists. Users can register, create multiple lists, add gifts, and share public links. Guests can view lists and reserve gifts without needing an account.",
+  "requestFramePermissions": []
+}
